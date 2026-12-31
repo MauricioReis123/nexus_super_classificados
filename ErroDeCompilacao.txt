@@ -1,0 +1,452 @@
+Fui compilar o projeto de classificados da pasta 'NexusClassificadosFluter' no GitHub e deu este erro de compilacao:
+
+WARNING: Your Android app project: app located at: /home/runner/work/nexus_super_classificados/nexus_super_classificados/android/app/build.gradle
+applies the Kotlin Gradle Plugin, which will cause build failures in future versions of Flutter.
+Please migrate your app to Built-in Kotlin using this guide: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-app-developers
+
+WARNING: Your app uses the following plugins that apply Kotlin Gradle Plugin (KGP): flutter_tts, flutter_webrtc
+Future versions of Flutter will fail to build if your app uses plugins that apply KGP.
+
+Please check the changelogs of these plugins and upgrade to a version that supports Built-in Kotlin.
+If no such version exists, report the issue to the plugin. If necessary, here is a guide on filing
+an issue against a plugin: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-app-developers#report-incompatible-kotlin-gradle-plugin-usage-to-plugin-authors
+
+If you are a plugin author, please migrate your plugin to Built-in Kotlin using this guide: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-plugin-authors
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: /home/runner/.pub-cache/hosted/pub.dev/geocoding_android-3.3.1/android/src/main/java/com/baseflow/geocoding/utils/LocaleConverter.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+/home/runner/.pub-cache/hosted/pub.dev/flutter_webrtc-0.12.12+hotfix.1/android/src/main/java/com/cloudwebrtc/webrtc/SurfaceTextureRenderer.java:125: warning: [removal] onSurfaceDestroyed() in Callback has been deprecated and marked for removal
+              public void onSurfaceDestroyed() {
+                          ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+1 warning
+Note: /home/runner/.pub-cache/hosted/pub.dev/google_mlkit_face_detection-0.11.1/android/src/main/java/com/google_mlkit_face_detection/FaceDetector.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+lib/utils/classifieds_taxonomy.dart:272:33: Error: A '$' has special meaning inside a string, and must be followed by an identifier or an expression in curly braces ({}).
+Try adding a backslash (\) to escape the '$'.
+          label: 'Condomínio (R$)',
+                                ^
+lib/services/media_player_service.dart:22:9: Error: Type 'MediaAssetType' not found.
+  final MediaAssetType kind;
+        ^^^^^^^^^^^^^^
+lib/services/payment_gateway_service.dart:129:10: Error: Type 'FiscalDocumentArtifact' not found.
+  Future<FiscalDocumentArtifact> generateTransactionReceiptPdf({
+         ^^^^^^^^^^^^^^^^^^^^^^
+lib/services/relatorios_metricas_service.dart:75:10: Error: Type 'ExportedReportArtifact' not found.
+  Future<ExportedReportArtifact> exportReport({
+         ^^^^^^^^^^^^^^^^^^^^^^
+lib/services/relatorios_metricas_service.dart:76:14: Error: Type 'ExportFileFormat' not found.
+    required ExportFileFormat format,
+             ^^^^^^^^^^^^^^^^
+lib/services/media_player_service.dart:30:17: Error: Undefined name 'MediaAssetType'.
+    this.kind = MediaAssetType.audio,
+                ^^^^^^^^^^^^^^
+lib/main.dart:98:39: Error: Required named parameter 'userId' must be provided.
+  await entitlementsService.initialize();
+                                      ^
+lib/main.dart:106:37: Error: Required named parameter 'userId' must be provided.
+  await compilanceService.initialize();
+                                    ^
+lib/main.dart:371:35: Error: The argument type 'TextDirection/*1*/' can't be assigned to the parameter type 'TextDirection/*2*/'.
+ - 'TextDirection/*1*/' is from 'package:intl/src/intl/text_direction.dart' ('../../../.pub-cache/hosted/pub.dev/intl-0.19.0/lib/src/intl/text_direction.dart').
+ - 'TextDirection/*2*/' is from 'dart:ui'.
+          textDirection: i18nCtrl.materialTextDirection,
+                                  ^
+lib/providers/omni_driver_provider.dart:141:18: Error: Method 'addListener' cannot be called on 'OmniVoiceSynthesisService?' because it is potentially null.
+ - 'OmniVoiceSynthesisService' is from 'package:nexus_super_classificados/services/voice_synthesis_service.dart' ('lib/services/voice_synthesis_service.dart').
+Try calling using ?. instead.
+    voiceService.addListener(_onNotificationServiceChanged);
+                 ^^^^^^^^^^^
+lib/services/backends_service.dart:13:39: Error: The getter 'ajaxUrl' isn't defined for the type 'OmniBackendService'.
+ - 'OmniBackendService' is from 'package:nexus_super_classificados/services/backend_service.dart' ('lib/services/backend_service.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'ajaxUrl'.
+  String get activeAjaxUrl => backend.ajaxUrl;
+                                      ^^^^^^^
+lib/services/backends_service.dart:14:39: Error: The getter 'jwtToken' isn't defined for the type 'OmniBackendService'.
+ - 'OmniBackendService' is from 'package:nexus_super_classificados/services/backend_service.dart' ('lib/services/backend_service.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'jwtToken'.
+  bool get hasSessionToken => backend.jwtToken != null && backend.jwtToken!.isNotEmpty;
+                                      ^^^^^^^^
+lib/services/backends_service.dart:14:67: Error: The getter 'jwtToken' isn't defined for the type 'OmniBackendService'.
+ - 'OmniBackendService' is from 'package:nexus_super_classificados/services/backend_service.dart' ('lib/services/backend_service.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'jwtToken'.
+  bool get hasSessionToken => backend.jwtToken != null && backend.jwtToken!.isNotEmpty;
+                                                                  ^^^^^^^^
+lib/services/backends_service.dart:19:20: Error: A value of type 'Future<Map<String, String>>' can't be returned from a function with return type 'Future<bool>'.
+ - 'Future' is from 'dart:async'.
+ - 'Map' is from 'dart:core'.
+    return backend.saveConfiguredDomain(domainOrIp, scheme: scheme);
+                   ^
+lib/services/backends_service.dart:23:20: Error: The method 'testConnection' isn't defined for the type 'OmniBackendService'.
+ - 'OmniBackendService' is from 'package:nexus_super_classificados/services/backend_service.dart' ('lib/services/backend_service.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'testConnection'.
+    return backend.testConnection();
+                   ^^^^^^^^^^^^^^
+lib/services/classifieds_creative_adapters_service.dart:51:30: Error: The method 'parseAbcToSequence' isn't defined for the type 'MultimediaMusicStudioService'.
+ - 'MultimediaMusicStudioService' is from 'package:nexus_super_classificados/core/modules/multimedia_music_studio_module/multimedia_music_studio_service.dart' ('lib/core/modules/multimedia_music_studio_module/multimedia_music_studio_service.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'parseAbcToSequence'.
+    final seq = _musicStudio.parseAbcToSequence(abc);
+                             ^^^^^^^^^^^^^^^^^^
+lib/services/classifieds_creative_adapters_service.dart:52:41: Error: The method 'exportSequenceToWavFile' isn't defined for the type 'MultimediaMusicStudioService'.
+ - 'MultimediaMusicStudioService' is from 'package:nexus_super_classificados/core/modules/multimedia_music_studio_module/multimedia_music_studio_service.dart' ('lib/core/modules/multimedia_music_studio_module/multimedia_music_studio_service.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'exportSequenceToWavFile'.
+    final filePath = await _musicStudio.exportSequenceToWavFile(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+lib/services/classifieds_creative_adapters_service.dart:58:25: Error: A value of type '({String abcNotation, dynamic durationMs, dynamic wavPath})' can't be returned from an async function with return type 'Future<({String abcNotation, int durationMs, String wavPath})>'.
+ - 'Future' is from 'dart:async'.
+      wavPath: filePath ?? '',
+                        ^
+lib/services/classifieds_creative_adapters_service.dart:127:34: Error: The method 'distanceKm' isn't defined for the type 'GeoLogisticsService'.
+ - 'GeoLogisticsService' is from 'package:nexus_super_classificados/core/modules/geo_logistics_module/geo_logistics_service.dart' ('lib/core/modules/geo_logistics_module/geo_logistics_service.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'distanceKm'.
+    final distKm = _geoLogistics.distanceKm(
+                                 ^^^^^^^^^^
+lib/services/classifieds_creative_adapters_service.dart:134:33: Error: The method 'quoteDynamicFreight' isn't defined for the type 'GeoLogisticsService'.
+ - 'GeoLogisticsService' is from 'package:nexus_super_classificados/core/modules/geo_logistics_module/geo_logistics_service.dart' ('lib/core/modules/geo_logistics_module/geo_logistics_service.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'quoteDynamicFreight'.
+    final quote = _geoLogistics.quoteDynamicFreight(
+                                ^^^^^^^^^^^^^^^^^^^
+lib/services/classifieds_creative_adapters_service.dart:140:12: Error: A value of type '({dynamic distanceKm, dynamic freightBrl, double weatherMultiplier})' can't be returned from an async function with return type 'Future<({double distanceKm, double freightBrl, double weatherMultiplier})>'.
+ - 'Future' is from 'dart:async'.
+    return (
+           ^
+lib/services/classifieds_creative_adapters_service.dart:257:27: Error: The method 'printHtmlViaSystem' isn't defined for the type 'FiscalPrinterService'.
+ - 'FiscalPrinterService' is from 'package:nexus_super_classificados/core/modules/fiscal_printer_module/fiscal_printer_service.dart' ('lib/core/modules/fiscal_printer_module/fiscal_printer_service.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'printHtmlViaSystem'.
+    return _fiscalPrinter.printHtmlViaSystem(
+                          ^^^^^^^^^^^^^^^^^^
+lib/services/i18n_service.dart:24:51: Error: The getter 'activeCountryCode' isn't defined for the type 'I18nController'.
+ - 'I18nController' is from 'package:nexus_super_classificados/tools/i18n.dart' ('lib/tools/i18n.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'activeCountryCode'.
+  String get activeCountryCode => toolsController.activeCountryCode;
+                                                  ^^^^^^^^^^^^^^^^^
+lib/services/i18n_service.dart:25:52: Error: The getter 'activeCountry' isn't defined for the type 'I18nController'.
+ - 'I18nController' is from 'package:nexus_super_classificados/tools/i18n.dart' ('lib/tools/i18n.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'activeCountry'.
+  String get activeLanguageCode => toolsController.activeCountry.languageCode;
+                                                   ^^^^^^^^^^^^^
+lib/services/i18n_service.dart:26:52: Error: The getter 'activeCountry' isn't defined for the type 'I18nController'.
+ - 'I18nController' is from 'package:nexus_super_classificados/tools/i18n.dart' ('lib/tools/i18n.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'activeCountry'.
+  String get activeCurrencyCode => toolsController.activeCountry.currencyCode;
+                                                   ^^^^^^^^^^^^^
+lib/services/i18n_service.dart:27:61: Error: The getter 'activeCountry' isn't defined for the type 'I18nController'.
+ - 'I18nController' is from 'package:nexus_super_classificados/tools/i18n.dart' ('lib/tools/i18n.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'activeCountry'.
+  I18nCountryRulePack get activeRulePack => toolsController.activeCountry;
+                                                            ^^^^^^^^^^^^^
+lib/services/i18n_service.dart:33:28: Error: The method 'translateText' isn't defined for the type 'I18nController'.
+ - 'I18nController' is from 'package:nexus_super_classificados/tools/i18n.dart' ('lib/tools/i18n.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'translateText'.
+    return toolsController.translateText(
+                           ^^^^^^^^^^^^^
+lib/services/i18n_service.dart:44:28: Error: The getter 'activeCountry' isn't defined for the type 'I18nController'.
+ - 'I18nController' is from 'package:nexus_super_classificados/tools/i18n.dart' ('lib/tools/i18n.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'activeCountry'.
+        '${toolsController.activeCountry.currencySymbol} ${amount.toStringAsFixed(2)}';
+                           ^^^^^^^^^^^^^
+lib/services/inteligence_hardwares_service.dart:624:44: Error: The method 'printHtmlViaSystem' isn't defined for the type 'FiscalPrinterService'.
+ - 'FiscalPrinterService' is from 'package:nexus_super_classificados/core/modules/fiscal_printer_module/fiscal_printer_service.dart' ('lib/core/modules/fiscal_printer_module/fiscal_printer_service.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'printHtmlViaSystem'.
+      final printed = await _fiscalPrinter.printHtmlViaSystem(
+                                           ^^^^^^^^^^^^^^^^^^
+lib/services/media_player_service.dart:22:9: Error: 'MediaAssetType' isn't a type.
+  final MediaAssetType kind;
+        ^^^^^^^^^^^^^^
+lib/services/media_player_service.dart:71:35: Error: The argument type 'String' can't be assigned to the parameter type 'CapturedMediaItem'.
+ - 'CapturedMediaItem' is from 'package:nexus_super_classificados/core/modules/media_capture_player_module/media_capture_player_contract.dart' ('lib/core/modules/media_capture_player_module/media_capture_player_contract.dart').
+    await _capturePlayer.playItem(itemId);
+                                  ^
+lib/services/media_player_service.dart:79:41: Error: The argument type 'String' can't be assigned to the parameter type 'CapturedMediaItem'.
+ - 'CapturedMediaItem' is from 'package:nexus_super_classificados/core/modules/media_capture_player_module/media_capture_player_contract.dart' ('lib/core/modules/media_capture_player_module/media_capture_player_contract.dart').
+    await _capturePlayer.playItem(entry.id);
+                                        ^
+lib/services/media_player_service.dart:122:40: Error: No named parameter with the name 'note'.
+    return _capturePlayer.capturePhoto(note: note);
+                                       ^^^^
+lib/services/media_player_service.dart:126:40: Error: No named parameter with the name 'note'.
+    return _capturePlayer.captureVideo(note: note);
+                                       ^^^^
+lib/services/payment_gateway_service.dart:142:29: Error: Required named parameter 'code' must be provided.
+              FiscalLineItem(
+                            ^
+lib/core/modules/fiscal_printer_module/fiscal_printer_contract.dart:40:9: Context: Found this candidate, but the arguments don't match.
+  const FiscalLineItem({
+        ^^^^^^^^^^^^^^
+lib/services/payment_gateway_service.dart:135:27: Error: The method 'generateOfficialPdfReceipt' isn't defined for the type 'FiscalPrinterService'.
+ - 'FiscalPrinterService' is from 'package:nexus_super_classificados/core/modules/fiscal_printer_module/fiscal_printer_service.dart' ('lib/core/modules/fiscal_printer_module/fiscal_printer_service.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'generateOfficialPdfReceipt'.
+    return _fiscalPrinter.generateOfficialPdfReceipt(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+lib/services/pdf_service.dart:177:45: Error: The method 'generateOfficialPdfReceipt' isn't defined for the type 'FiscalPrinterService'.
+ - 'FiscalPrinterService' is from 'package:nexus_super_classificados/core/modules/fiscal_printer_module/fiscal_printer_service.dart' ('lib/core/modules/fiscal_printer_module/fiscal_printer_service.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'generateOfficialPdfReceipt'.
+      final artifact = await _fiscalPrinter.generateOfficialPdfReceipt(
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+lib/services/pdf_service.dart:208:42: Error: The method 'extractTextFromDocumentImage' isn't defined for the type 'ScannerSignatureService'.
+ - 'ScannerSignatureService' is from 'package:nexus_super_classificados/core/modules/scanner_signature_module/scanner_signature_service.dart' ('lib/core/modules/scanner_signature_module/scanner_signature_service.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'extractTextFromDocumentImage'.
+    final scan = await _scannerSignature.extractTextFromDocumentImage();
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+lib/services/pdf_service.dart:263:23: Error: Required named parameter 'code' must be provided.
+        FiscalLineItem(
+                      ^
+lib/core/modules/fiscal_printer_module/fiscal_printer_contract.dart:40:9: Context: Found this candidate, but the arguments don't match.
+  const FiscalLineItem({
+        ^^^^^^^^^^^^^^
+lib/services/pdf_service.dart:271:44: Error: The method 'generateOfficialPdfReceipt' isn't defined for the type 'FiscalPrinterService'.
+ - 'FiscalPrinterService' is from 'package:nexus_super_classificados/core/modules/fiscal_printer_module/fiscal_printer_service.dart' ('lib/core/modules/fiscal_printer_module/fiscal_printer_service.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'generateOfficialPdfReceipt'.
+    final generated = await _fiscalPrinter.generateOfficialPdfReceipt(
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+lib/services/pdf_service.dart:341:21: Error: Required named parameter 'code' must be provided.
+      FiscalLineItem(
+                    ^
+lib/core/modules/fiscal_printer_module/fiscal_printer_contract.dart:40:9: Context: Found this candidate, but the arguments don't match.
+  const FiscalLineItem({
+        ^^^^^^^^^^^^^^
+lib/services/pdf_service.dart:348:23: Error: Required named parameter 'code' must be provided.
+        FiscalLineItem(
+                      ^
+lib/core/modules/fiscal_printer_module/fiscal_printer_contract.dart:40:9: Context: Found this candidate, but the arguments don't match.
+  const FiscalLineItem({
+        ^^^^^^^^^^^^^^
+lib/services/projeto_generico_matriz_core_service.dart:72:31: Error: The getter 'isAvailable' isn't defined for the type 'OmniFirebaseService'.
+ - 'OmniFirebaseService' is from 'package:nexus_super_classificados/services/firebase_service.dart' ('lib/services/firebase_service.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'isAvailable'.
+      firebaseReady: firebase.isAvailable,
+                              ^^^^^^^^^^^
+lib/services/relatorios_metricas_service.dart:53:31: Error: The method 'buildDreSummary' isn't defined for the type 'CashRegisterService'.
+ - 'CashRegisterService' is from 'package:nexus_super_classificados/core/modules/cash_register_module/cash_register_service.dart' ('lib/core/modules/cash_register_module/cash_register_service.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'buildDreSummary'.
+    final dre = _cashRegister.buildDreSummary();
+                              ^^^^^^^^^^^^^^^
+lib/services/relatorios_metricas_service.dart:55:7: Error: No named parameter with the name 'grossRevenue'.
+      grossRevenue: dre.totalInflows + extraRevenue,
+      ^^^^^^^^^^^^
+lib/services/relatorios_metricas_service.dart:76:14: Error: 'ExportFileFormat' isn't a type.
+    required ExportFileFormat format,
+             ^^^^^^^^^^^^^^^^
+lib/services/relatorios_metricas_service.dart:80:29: Error: The method 'exportStructuredReport' isn't defined for the type 'BusinessEnginesService'.
+ - 'BusinessEnginesService' is from 'package:nexus_super_classificados/core/modules/business_engines_module/business_engines_service.dart' ('lib/core/modules/business_engines_module/business_engines_service.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'exportStructuredReport'.
+    return _businessEngines.exportStructuredReport(
+                            ^^^^^^^^^^^^^^^^^^^^^^
+lib/services/seguranca_acesso_service.dart:45:16: Error: The method 'setActorContext' isn't defined for the type 'RbacAuditService'.
+ - 'RbacAuditService' is from 'package:nexus_super_classificados/core/modules/rbac_audit_module/rbac_audit_service.dart' ('lib/core/modules/rbac_audit_module/rbac_audit_service.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'setActorContext'.
+    _rbacAudit.setActorContext(
+               ^^^^^^^^^^^^^^^
+lib/services/seguranca_acesso_service.dart:70:24: Error: The method 'setActorContext' isn't defined for the type 'RbacAuditService'.
+ - 'RbacAuditService' is from 'package:nexus_super_classificados/core/modules/rbac_audit_module/rbac_audit_service.dart' ('lib/core/modules/rbac_audit_module/rbac_audit_service.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'setActorContext'.
+      await _rbacAudit.setActorContext(
+                       ^^^^^^^^^^^^^^^
+lib/services/seguranca_acesso_service.dart:78:9: Error: No named parameter with the name 'metadata'.
+        metadata: {'verified': true},
+        ^^^^^^^^
+lib/services/seguranca_acesso_service.dart:127:39: Error: The method 'authorizeAndRecordCriticalOperation' isn't defined for the type 'RbacAuditService'.
+ - 'RbacAuditService' is from 'package:nexus_super_classificados/core/modules/rbac_audit_module/rbac_audit_service.dart' ('lib/core/modules/rbac_audit_module/rbac_audit_service.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'authorizeAndRecordCriticalOperation'.
+    final approved = await _rbacAudit.authorizeAndRecordCriticalOperation(
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+lib/services/seguranca_acesso_service.dart:152:7: Error: No named parameter with the name 'metadata'.
+      metadata: metadata,
+      ^^^^^^^^
+lib/services/sql_service.dart:40:24: Error: The method 'upsertRecord' isn't defined for the type 'OfflineSyncService'.
+ - 'OfflineSyncService' is from 'package:nexus_super_classificados/core/modules/offline_sync_module/offline_sync_service.dart' ('lib/core/modules/offline_sync_module/offline_sync_service.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'upsertRecord'.
+    await _offlineSync.upsertRecord(
+                       ^^^^^^^^^^^^
+lib/services/sql_service.dart:69:26: Error: The method 'upsertRecord' isn't defined for the type 'OfflineSyncService'.
+ - 'OfflineSyncService' is from 'package:nexus_super_classificados/core/modules/offline_sync_module/offline_sync_service.dart' ('lib/core/modules/offline_sync_module/offline_sync_service.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'upsertRecord'.
+      await _offlineSync.upsertRecord(
+                         ^^^^^^^^^^^^
+lib/services/sql_service.dart:127:30: Error: The method 'upsertRecord' isn't defined for the type 'OfflineSyncService'.
+ - 'OfflineSyncService' is from 'package:nexus_super_classificados/core/modules/offline_sync_module/offline_sync_service.dart' ('lib/core/modules/offline_sync_module/offline_sync_service.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'upsertRecord'.
+          await _offlineSync.upsertRecord(
+                             ^^^^^^^^^^^^
+lib/services/sql_service.dart:139:32: Error: The method 'getCollection' isn't defined for the type 'OfflineSyncService'.
+ - 'OfflineSyncService' is from 'package:nexus_super_classificados/core/modules/offline_sync_module/offline_sync_service.dart' ('lib/core/modules/offline_sync_module/offline_sync_service.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'getCollection'.
+    final local = _offlineSync.getCollection(entityType);
+                               ^^^^^^^^^^^^^
+lib/services/sql_service.dart:171:34: Error: The method 'getDirtyRecords' isn't defined for the type 'OfflineSyncService'.
+ - 'OfflineSyncService' is from 'package:nexus_super_classificados/core/modules/offline_sync_module/offline_sync_service.dart' ('lib/core/modules/offline_sync_module/offline_sync_service.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'getDirtyRecords'.
+      final dirty = _offlineSync.getDirtyRecords();
+                                 ^^^^^^^^^^^^^^^
+lib/services/sql_service.dart:184:30: Error: The method 'upsertRecord' isn't defined for the type 'OfflineSyncService'.
+ - 'OfflineSyncService' is from 'package:nexus_super_classificados/core/modules/offline_sync_module/offline_sync_service.dart' ('lib/core/modules/offline_sync_module/offline_sync_service.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'upsertRecord'.
+          await _offlineSync.upsertRecord(
+                             ^^^^^^^^^^^^
+lib/services/sql_service.dart:193:26: Error: The method 'runTaskQueue' isn't defined for the type 'OfflineSyncService'.
+ - 'OfflineSyncService' is from 'package:nexus_super_classificados/core/modules/offline_sync_module/offline_sync_service.dart' ('lib/core/modules/offline_sync_module/offline_sync_service.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'runTaskQueue'.
+      await _offlineSync.runTaskQueue((BackgroundSyncTask task) async {
+                         ^^^^^^^^^^^^
+lib/tools/i18n.dart:2094:23: Error: Member not found: 'ltr'.
+      ? TextDirection.ltr
+                      ^^^
+lib/tools/i18n.dart:2096:27: Error: Member not found: 'rtl'.
+          ? TextDirection.rtl
+                          ^^^
+lib/tools/i18n.dart:2097:27: Error: Member not found: 'ltr'.
+          : TextDirection.ltr);
+                          ^^^
+lib/tools/i18n.dart:3245:27: Error: Member not found: 'rtl'.
+          ? TextDirection.rtl
+                          ^^^
+lib/tools/i18n.dart:3246:27: Error: Member not found: 'ltr'.
+          : TextDirection.ltr,
+                          ^^^
+lib/screens/classifieds_profile_hub_screen.dart:65:21: Error: No named parameter with the name 'photoUrl'.
+                    photoUrl: driver.photoUrl,
+                    ^^^^^^^^
+lib/widgets/driver_avatar.dart:13:9: Context: Found this candidate, but the arguments don't match.
+  const DriverAvatar({
+        ^^^^^^^^^^^^
+lib/screens/classifieds_profile_hub_screen.dart:76:34: Error: The getter 'fullName' isn't defined for the type 'OmniDriver'.
+ - 'OmniDriver' is from 'package:nexus_super_classificados/models/omni_models.dart' ('lib/models/omni_models.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'fullName'.
+                          driver.fullName.trim().isNotEmpty
+                                 ^^^^^^^^
+lib/screens/classifieds_profile_hub_screen.dart:77:40: Error: The getter 'fullName' isn't defined for the type 'OmniDriver'.
+ - 'OmniDriver' is from 'package:nexus_super_classificados/models/omni_models.dart' ('lib/models/omni_models.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'fullName'.
+                              ? driver.fullName
+                                       ^^^^^^^^
+lib/screens/matriz_services_hub_screen.dart:107:9: Error: No named parameter with the name 'segmentId'.
+        segmentId: seg.profile.segmentId,
+        ^^^^^^^^^
+lib/screens/matriz_services_hub_screen.dart:428:37: Error: The getter 'blockedBySafetyGuardrail' isn't defined for the type 'LiveHelpEventEntry'.
+ - 'LiveHelpEventEntry' is from 'package:nexus_super_classificados/services/help_service.dart' ('lib/services/help_service.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'blockedBySafetyGuardrail'.
+                          if (entry.blockedBySafetyGuardrail) {
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^
+lib/screens/matriz_services_hub_screen.dart:429:49: Error: The getter 'assistantResponse' isn't defined for the type 'LiveHelpEventEntry'.
+ - 'LiveHelpEventEntry' is from 'package:nexus_super_classificados/services/help_service.dart' ('lib/services/help_service.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'assistantResponse'.
+                            _notifyBanner(entry.assistantResponse, isError: true);
+                                                ^^^^^^^^^^^^^^^^^
+lib/screens/matriz_services_hub_screen.dart:453:36: Error: The getter 'blockedBySafetyGuardrail' isn't defined for the type 'LiveHelpEventEntry'.
+ - 'LiveHelpEventEntry' is from 'package:nexus_super_classificados/services/help_service.dart' ('lib/services/help_service.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'blockedBySafetyGuardrail'.
+                    borderColor: h.blockedBySafetyGuardrail
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^
+lib/screens/matriz_services_hub_screen.dart:461:48: Error: The getter 'userPrompt' isn't defined for the type 'LiveHelpEventEntry'.
+ - 'LiveHelpEventEntry' is from 'package:nexus_super_classificados/services/help_service.dart' ('lib/services/help_service.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'userPrompt'.
+                        'Você (${h.mode}): ${h.userPrompt}',
+                                               ^^^^^^^^^^
+lib/screens/matriz_services_hub_screen.dart:466:27: Error: The getter 'assistantResponse' isn't defined for the type 'LiveHelpEventEntry'.
+ - 'LiveHelpEventEntry' is from 'package:nexus_super_classificados/services/help_service.dart' ('lib/services/help_service.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'assistantResponse'.
+                        h.assistantResponse,
+                          ^^^^^^^^^^^^^^^^^
+lib/screens/matriz_services_hub_screen.dart:469:36: Error: The getter 'blockedBySafetyGuardrail' isn't defined for the type 'LiveHelpEventEntry'.
+ - 'LiveHelpEventEntry' is from 'package:nexus_super_classificados/services/help_service.dart' ('lib/services/help_service.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'blockedBySafetyGuardrail'.
+                          color: h.blockedBySafetyGuardrail ? OmniTheme.rose500 : OmniTheme.slate300,
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^
+lib/screens/matriz_services_hub_screen.dart:520:64: Error: The getter 'isPaidActive' isn't defined for the type 'EntitlementsAndBillingService'.
+ - 'EntitlementsAndBillingService' is from 'package:nexus_super_classificados/services/entitlements_and_billing_service.dart' ('lib/services/entitlements_and_billing_service.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'isPaidActive'.
+          decoration: OmniTheme.neonCardDecoration(active: ent.isPaidActive),
+                                                               ^^^^^^^^^^^^
+lib/screens/matriz_services_hub_screen.dart:528:31: Error: The getter 'isOwnerUnlimitedBypass' isn't defined for the type 'EntitlementsAndBillingService'.
+ - 'EntitlementsAndBillingService' is from 'package:nexus_super_classificados/services/entitlements_and_billing_service.dart' ('lib/services/entitlements_and_billing_service.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'isOwnerUnlimitedBypass'.
+                    text: ent.isOwnerUnlimitedBypass
+                              ^^^^^^^^^^^^^^^^^^^^^^
+lib/screens/matriz_services_hub_screen.dart:530:47: Error: The getter 'activeTier' isn't defined for the type 'EntitlementsAndBillingService'.
+ - 'EntitlementsAndBillingService' is from 'package:nexus_super_classificados/services/entitlements_and_billing_service.dart' ('lib/services/entitlements_and_billing_service.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'activeTier'.
+                        : 'PLANO ATIVO: ${ent.activeTier.wireValue.toUpperCase()}',
+                                              ^^^^^^^^^^
+lib/screens/matriz_services_hub_screen.dart:531:32: Error: The getter 'isPaidActive' isn't defined for the type 'EntitlementsAndBillingService'.
+ - 'EntitlementsAndBillingService' is from 'package:nexus_super_classificados/services/entitlements_and_billing_service.dart' ('lib/services/entitlements_and_billing_service.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'isPaidActive'.
+                    color: ent.isPaidActive ? OmniTheme.neonEmerald : OmniTheme.amber400,
+                               ^^^^^^^^^^^^
+lib/screens/matriz_services_hub_screen.dart:538:23: Error: No named parameter with the name 'segmentId'.
+                      segmentId: context.read<SegmentContextService>().profile.segmentId,
+                      ^^^^^^^^^
+lib/screens/matriz_services_hub_screen.dart:874:69: Error: Member not found: 'scale'.
+                    if (activeHw.category == HardwareDeviceCategory.scale)
+                                                                    ^^^^^
+lib/screens/matriz_services_hub_screen.dart:805:73: Error: The getter 'addressOrId' isn't defined for the type 'DetectedPeripheralDevice'.
+ - 'DetectedPeripheralDevice' is from 'package:nexus_super_classificados/services/inteligence_hardwares_service.dart' ('lib/services/inteligence_hardwares_service.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'addressOrId'.
+                      '• ${d.name} [${d.transport.toUpperCase()}] — ${d.addressOrId}',
+                                                                        ^^^^^^^^^^^
+lib/screens/matriz_services_hub_screen.dart:888:39: Error: The getter 'steps' isn't defined for the type 'HardwareDiagnosticResult'.
+ - 'HardwareDiagnosticResult' is from 'package:nexus_super_classificados/services/inteligence_hardwares_service.dart' ('lib/services/inteligence_hardwares_service.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'steps'.
+                ..._lastHwDiagnostic!.steps.map(
+                                      ^^^^^
+lib/screens/matriz_services_hub_screen.dart:956:43: Error: Member not found: 'thermalPrinter'.
+    var category = HardwareDeviceCategory.thermalPrinter;
+                                          ^^^^^^^^^^^^^^
+lib/screens/matriz_services_hub_screen.dart:2021:40: Error: Member not found: 'creditBureaus'.
+                items: AiEngineService.creditBureaus
+                                       ^^^^^^^^^^^^^
+lib/screens/matriz_services_hub_screen.dart:1974:66: Error: The getter 'segmentId' isn't defined for the type 'String'.
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'segmentId'.
+                  final active = seg.profile.segmentId == preset.segmentId;
+                                                                 ^^^^^^^^^
+lib/screens/matriz_services_hub_screen.dart:1980:30: Error: The getter 'displayName' isn't defined for the type 'String'.
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'displayName'.
+                      preset.displayName,
+                             ^^^^^^^^^^^
+lib/screens/matriz_services_hub_screen.dart:1984:52: Error: The getter 'segmentId' isn't defined for the type 'String'.
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'segmentId'.
+                      await seg.applyPreset(preset.segmentId);
+                                                   ^^^^^^^^^
+lib/screens/matriz_services_hub_screen.dart:1985:70: Error: The getter 'displayName' isn't defined for the type 'String'.
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'displayName'.
+                      _notifyBanner('Segmento alterado para ${preset.displayName}.');
+                                                                     ^^^^^^^^^^^
+lib/screens/matriz_services_hub_screen.dart:1975:26: Error: A value of type 'ChoiceChip' can't be returned from a function with return type 'MapEntry<dynamic, dynamic>'.
+ - 'ChoiceChip' is from 'package:flutter/src/material/choice_chip.dart' ('/opt/hostedtoolcache/flutter/stable-3.50.4-x64/flutter/packages/flutter/lib/src/material/choice_chip.dart').
+ - 'MapEntry' is from 'dart:core'.
+                  return ChoiceChip(
+                         ^
+lib/screens/matriz_services_hub_screen.dart:1973:68: Error: The argument type 'MapEntry<dynamic, dynamic> Function(String)' can't be assigned to the parameter type 'MapEntry<dynamic, dynamic> Function(String, AppSegmentProfile)'.
+ - 'MapEntry' is from 'dart:core'.
+ - 'AppSegmentProfile' is from 'package:nexus_super_classificados/services/segment_context_service.dart' ('lib/services/segment_context_service.dart').
+                children: SegmentContextService.builtInPresets.map((preset) {
+                                                                   ^
+lib/screens/matriz_services_hub_screen.dart:1988:20: Error: The method 'toList' isn't defined for the type 'Map<dynamic, dynamic>'.
+ - 'Map' is from 'dart:core'.
+Try correcting the name to the name of an existing method, or defining a method named 'toList'.
+                }).toList(),
+                   ^^^^^^
+Target kernel_snapshot_program failed: Exception
+
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileFlutterBuildRelease' (registered by plugin 'com.android.internal.application').
+> Process 'command '/opt/hostedtoolcache/flutter/stable-3.50.4-x64/flutter/bin/flutter'' finished with non-zero exit value 1
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 5m 7s
+Running Gradle task 'assembleRelease'...                          310.0s
+Gradle task assembleRelease failed with exit code 1
+Error: Process completed with exit code 1.
